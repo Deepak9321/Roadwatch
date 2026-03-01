@@ -1,0 +1,44 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+:root{
+  --container-max: 1120px;
+}
+
+body{
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #111827;
+}
+
+/* Basic utility classes for consistent UI polish using Tailwind apply */
+.btn { @apply inline-flex items-center px-3 py-2 rounded font-semibold; }
+.btn-primary { @apply bg-blue-600 text-white hover:bg-blue-700; }
+.card { @apply bg-white rounded-lg shadow-sm p-4; }
+
+/* Make images in gallery feel nicer */
+.image-cover { @apply object-cover w-full h-full; }
+
+/* Dropdown fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.2s ease-in-out;
+}

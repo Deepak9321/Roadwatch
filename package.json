@@ -1,0 +1,47 @@
+{
+  "name": "roadwatch",
+  "version": "1.0.0",
+  "description": "Lightweight web-based pothole reporting system",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "lint:fix": "next lint --fix",
+    "format": "prettier --write .",
+    "analyze": "cross-env ANALYZE=true next build",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^2.9.0",
+    "leaflet": "^1.9.4",
+    "mongoose": "^7.5.0",
+    "multer": "^1.4.5-lts.1",
+    "next": "^14.0.0",
+    "next-auth": "^4.24.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-leaflet": "^4.2.1",
+    "sharp": "^0.33.0"
+  },
+  "devDependencies": {
+    "@next/bundle-analyzer": "^13.5.11",
+    "@testing-library/jest-dom": "^6.1.5",
+    "@testing-library/react": "^14.1.2",
+    "autoprefixer": "^10.4.14",
+    "babel-jest": "^29.7.0",
+    "cross-env": "^7.0.3",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^14.2.35",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "postcss": "^8.4.24",
+    "prettier": "^3.8.1",
+    "tailwindcss": "^3.3.0"
+  }
+}
